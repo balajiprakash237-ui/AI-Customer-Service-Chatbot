@@ -1,0 +1,154 @@
+{
+  "greeting": {
+    "patterns": [
+      "hello",
+      "hi",
+      "hey",
+      "good morning",
+      "good evening",
+      "how are you"
+    ],
+    "responses": [
+      "Hello! How can I assist you today?",
+      "Hi there! Welcome to our AI customer support.",
+      "Hey! How may I help you?"
+    ]
+  },
+
+  "course_details": {
+    "patterns": [
+      "course",
+      "courses",
+      "available courses",
+      "ai course",
+      "python course",
+      "what courses do you offer"
+    ],
+    "responses": [
+      "We provide AI, Python, Data Science, and Full Stack Development courses.",
+      "Our popular courses include Artificial Intelligence and Web Development."
+    ]
+  },
+
+  "fees": {
+    "patterns": [
+      "fees",
+      "price",
+      "cost",
+      "course fees",
+      "how much"
+    ],
+    "responses": [
+      "Course fees vary depending on the selected program.",
+      "Please contact our support team for detailed fee information."
+    ]
+  },
+
+  "timings": {
+    "patterns": [
+      "timing",
+      "working hours",
+      "support timing",
+      "class timing",
+      "when are you open"
+    ],
+    "responses": [
+      "Our support team is available from 9 AM to 6 PM.",
+      "Classes are conducted between 9 AM and 6 PM."
+    ]
+  },
+
+  "internship": {
+    "patterns": [
+      "internship",
+      "ai internship",
+      "internship details",
+      "internship duration",
+      "certificate"
+    ],
+    "responses": [
+      "We provide 1-month, 2-month, and 3-month AI internships.",
+      "Internships include real-time projects and certification."
+    ]
+  },
+
+  "location": {
+    "patterns": [
+      "location",
+      "address",
+      "office location",
+      "where are you located"
+    ],
+    "responses": [
+      "Please visit our official website for office address details.",
+      "Our location details are available on the contact page."
+    ]
+  },
+
+  "contact": {
+    "patterns": [
+      "contact",
+      "phone number",
+      "email",
+      "support number"
+    ],
+    "responses": [
+      "You can contact us through our official email and support number.",
+      "Please check our website contact section for support details."
+    ]
+  },
+
+  "projects": {
+    "patterns": [
+      "project",
+      "ai project",
+      "internship project",
+      "project topics"
+    ],
+    "responses": [
+      "We provide AI project topics like chatbots, spam classifiers, and recommendation systems.",
+      "AI internship projects include NLP, Machine Learning, and chatbot applications."
+    ]
+  },
+
+  "mongodb": {
+    "patterns": [
+      "mongodb",
+      "database",
+      "store chats",
+      "chat history"
+    ],
+    "responses": [
+      "MongoDB is used to store chatbot conversations and user data.",
+      "We use MongoDB database integration for advanced chatbot features."
+    ]
+  },
+
+  "thanks": {
+    "patterns": [
+      "thank you",
+      "thanks",
+      "great",
+      "awesome"
+    ],
+    "responses": [
+      "You're welcome!",
+      "Happy to help!",
+      "Glad I could assist you."
+    ]
+  },
+
+  "goodbye": {
+    "patterns": [
+      "bye",
+      "goodbye",
+      "see you",
+      "exit"
+    ],
+    "responses": [
+      "Thank you for visiting. Have a nice day!",
+      "Goodbye! Feel free to chat again.",
+      "See you soon!"
+    ]
+  }
+}
